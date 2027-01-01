@@ -9,5 +9,5 @@ LICENSE=BSD-2
 RDEPEND=>=x11-libs/gtk+-3.16.0:3 >=xfce-base/libxfce4ui-4.14:=[gtk3(+)] >=xfce-base/libxfce4util-4.14:=[gtk3(+)] >=xfce-base/xfce4-panel-4.14:=
 SLOT=0
 SRC_URI=https://archive.xfce.org/src/panel-plugins/xfce4-diskperf-plugin/2.7/xfce4-diskperf-plugin-2.7.0.tar.bz2
-_eclasses_=xdg-utils	14d00d009167652b1fa363e55effe213
+_eclasses_=xdg-utils	91bb690f22373080fa695be019b7ef94
 _md5_=24018dfad175fe32a1656cd28b3e1fb0
